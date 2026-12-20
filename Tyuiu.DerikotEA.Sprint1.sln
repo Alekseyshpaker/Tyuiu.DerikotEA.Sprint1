@@ -1,8 +1,59 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint1.Task1.V3", "Tyuiu.DerikotEA.Sprint1.Task1.V3\Tyuiu.DerikotEA.Sprint1.Task1.V3.csproj", "{29D9DB48-C8AB-4271-BD3B-2B152D99C396}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint1.Task1.V3.Lib", "Tyuiu.DerikotEA.Sprint1.Task1.V3.Lib\Tyuiu.DerikotEA.Sprint1.Task1.V3.Lib.csproj", "{1DE4B6A0-6038-4559-B53A-9B2AEB019564}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DerikotEA.Sprint1.Task1.V3.Test", "Tyuiu.DerikotEA.Sprint1.Task1.V3.Test\Tyuiu.DerikotEA.Sprint1.Task1.V3.Test.csproj", "{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|x64.Build.0 = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Debug|x86.Build.0 = Debug|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|x64.ActiveCfg = Release|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|x64.Build.0 = Release|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|x86.ActiveCfg = Release|Any CPU
+		{29D9DB48-C8AB-4271-BD3B-2B152D99C396}.Release|x86.Build.0 = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|x64.Build.0 = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Debug|x86.Build.0 = Debug|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|x64.ActiveCfg = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|x64.Build.0 = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|x86.ActiveCfg = Release|Any CPU
+		{1DE4B6A0-6038-4559-B53A-9B2AEB019564}.Release|x86.Build.0 = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|x64.Build.0 = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Debug|x86.Build.0 = Debug|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|x64.ActiveCfg = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|x64.Build.0 = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|x86.ActiveCfg = Release|Any CPU
+		{26AD5BDC-DE13-4A2F-8908-C6C41EC286FA}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
